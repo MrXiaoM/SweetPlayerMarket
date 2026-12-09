@@ -23,7 +23,10 @@ import top.mrxiaom.sweet.playermarket.func.AbstractModule;
 import top.mrxiaom.sweet.playermarket.func.AutoDeployManager;
 import top.mrxiaom.sweet.playermarket.func.LimitationManager;
 
-import java.util.*;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Collections;
+import java.util.List;
 
 import static top.mrxiaom.pluginbase.utils.CollectionUtils.startsWith;
 

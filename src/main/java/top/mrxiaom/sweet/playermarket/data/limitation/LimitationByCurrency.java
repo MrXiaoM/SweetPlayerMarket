@@ -4,10 +4,10 @@ import org.bukkit.configuration.ConfigurationSection;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 import top.mrxiaom.sweet.playermarket.SweetPlayerMarket;
-import top.mrxiaom.sweet.playermarket.data.limitation.item.*;
 import top.mrxiaom.sweet.playermarket.economy.IEconomy;
 
-import java.util.*;
+import java.util.HashSet;
+import java.util.Set;
 
 public class LimitationByCurrency extends BaseLimitation {
     private final @NotNull Set<String> currencyList = new HashSet<>();
