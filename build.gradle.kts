@@ -66,7 +66,7 @@ dependencies {
     base.collectPluginHolders()
 
     implementation(base.depend.EvalEx)
-    implementation("de.tr7zw:item-nbt-api:2.16.1")
+    implementation("de.tr7zw:item-nbt-api:2.16.2")
     for (artifact in pluginBaseModules) {
         implementation(artifact)
     }
