@@ -44,7 +44,7 @@ jobs:
             paper
             spigot
             bukkit
-          game-versions: 1.8 - 26.3
+          game-versions: 1.8 - 26.4
           # PlayerPoints, CraftEngine, PlaceholderAPI
           dependencies: |-
             [
