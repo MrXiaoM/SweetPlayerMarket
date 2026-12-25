@@ -9,7 +9,7 @@ plugins {
 
 buildscript {
     repositories.mavenCentral()
-    dependencies.classpath("top.mrxiaom:LibrariesResolver-Gradle:1.8.3")
+    dependencies.classpath("top.mrxiaom:LibrariesResolver-Gradle:1.8.4")
 }
 val base = LibraryHelper(project)
 
@@ -56,8 +56,8 @@ dependencies {
     // NeigeItems
     compileOnly("pers.neige.neigeitems:NeigeItems:1.21.128")
     // CraftEngine
-    compileOnly("net.momirealms:craft-engine-core:26.11")
-    compileOnly("net.momirealms:craft-engine-bukkit:26.11")
+    compileOnly("net.momirealms:craft-engine-core:26.12")
+    compileOnly("net.momirealms:craft-engine-bukkit:26.12")
     // Nexo
     compileOnly("com.nexomc:nexo:1.19.1")
 
